@@ -113,13 +113,6 @@ section { padding-top: 56px; }
 .exp-list li:last-child { margin-bottom: 0; }
 .exp-list li::before { content: "›"; position: absolute; left: 0; color: var(--green-dim); }
 
-/* — journey — */
-.journey-list { margin: 6px 0 0; color: var(--grey); }
-.journey-list .row { display: flex; gap: 10px; }
-.journey-list .idx { color: var(--grey-dim); width: 2.4em; }
-.journey-list .current { color: var(--green); }
-.journey-list .arrow { color: var(--grey-dim); margin-left: 6px; }
-
 /* — skills json — */
 .json { margin: 6px 0 0; color: var(--grey); }
 .json .key { color: var(--green); }
